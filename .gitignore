@@ -1,18 +1,48 @@
-# Python
+# Python bytecode and caches
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
 
-# Dataset
-dataset/
-
-# Models
-models/
-
-# Environment
+# Local Python environments
+.env
+.env.*
 env/
 venv/
+.venv/
 laugh_env/
+vision_env/
+
+# Conda environment exports are kept; local env folders are ignored
+
+# Dataset and trained model artifacts
+dataset/
+models/
+*.h5
+*.keras
+*.pkl
+*.joblib
+*.onnx
+
+# Generated outputs
+results/
 
 # Jupyter
 .ipynb_checkpoints/
 
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+.tmp.driveupload/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

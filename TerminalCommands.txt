@@ -1,0 +1,6 @@
+﻿conda activate vision_env
+
+cd "C:\Users\arkik\OneDrive\Desktop\Laughter Detection Project\src"
+
+python main_mediapipe.py
+

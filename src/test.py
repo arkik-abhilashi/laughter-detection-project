@@ -5,11 +5,11 @@ from tensorflow.keras.models import load_model
 IMG_SIZE = 48
 BATCH_SIZE = 64
 
-# Load saved model
-model = load_model("../models/emotion_model.h5")
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-# Load test dataset
-test_dir = "../dataset/test"
+model = load_model(os.path.join(BASE_DIR, "models", "emotion_model1.h5"))
+
+test_dir = os.path.join(BASE_DIR, "dataset", "test")
 
 test_datagen = ImageDataGenerator(rescale=1./255)
 

@@ -1,14 +1,34 @@
-# Nervous Laugh Detection
+﻿# Laughter Detection and Prediction for Emotional State Analysis
 
-Binary classification model trained on FER-2013 dataset.
+Final working system: real-time facial emotion recognition using the FER-trained CNN model with MediaPipe landmark rules for laughter and nervous laughter detection.
 
-Happy + Surprise → Laugh  
-All other emotions → Not Laugh
+## Active Files
 
-## Run
+- `src/main_mediapipe.py` - final real-time detection program
+- `src/generate_results.py` - final graph/result generation script
+- `models/emotion_model1.h5` - trained FER emotion model
+- `dataset/train` and `dataset/test` - FER emotion dataset folders
 
-cd src
-python train.py
+## Run Real-Time Detection
 
-After training:
-python live_detection.py
+```bat
+conda activate vision_env
+cd "C:\Users\arkik\OneDrive\Desktop\Laughter Detection Project\src"
+python main_mediapipe.py
+```
+
+Press `Q` to exit the webcam window.
+
+## Generate Research Results
+
+```bat
+conda activate vision_env
+cd "C:\Users\arkik\OneDrive\Desktop\Laughter Detection Project\src"
+python generate_results.py
+```
+
+Generated graphs and reports are saved in:
+
+```text
+results\research_graphs
+```
